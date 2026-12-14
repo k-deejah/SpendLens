@@ -1,0 +1,109 @@
+{
+  "dataset_rows": 60,
+  "train_rows": 48,
+  "test_rows": 12,
+  "classes": [
+    "bills",
+    "food",
+    "income",
+    "shopping",
+    "transfer",
+    "transport"
+  ],
+  "random_state": 42,
+  "selected_model": "Logistic Regression",
+  "supports_probabilities": true,
+  "cv_comparison": [
+    {
+      "Model": "Logistic Regression",
+      "CV Splits": 4,
+      "CV Accuracy Mean": 0.6875,
+      "CV Accuracy Std": 0.1083,
+      "CV Macro F1 Mean": 0.6732,
+      "CV Macro F1 Std": 0.103,
+      "Supports Probabilities": true
+    },
+    {
+      "Model": "Linear SVM",
+      "CV Splits": 4,
+      "CV Accuracy Mean": 0.6875,
+      "CV Accuracy Std": 0.0908,
+      "CV Macro F1 Mean": 0.671,
+      "CV Macro F1 Std": 0.0938,
+      "Supports Probabilities": false
+    },
+    {
+      "Model": "Naive Bayes",
+      "CV Splits": 4,
+      "CV Accuracy Mean": 0.6458,
+      "CV Accuracy Std": 0.1233,
+      "CV Macro F1 Mean": 0.6285,
+      "CV Macro F1 Std": 0.1332,
+      "Supports Probabilities": true
+    }
+  ],
+  "held_out_test": {
+    "accuracy": 0.8333,
+    "macro_precision": 0.8611,
+    "macro_recall": 0.8333,
+    "macro_f1": 0.8278,
+    "confusion_matrix_labels": [
+      "bills",
+      "food",
+      "income",
+      "shopping",
+      "transfer",
+      "transport"
+    ],
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ]
+  }
+}
